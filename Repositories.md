@@ -1,5 +1,3 @@
-> **Synced from [clinkkeys.app/docs](https://clinkkeys.app/docs). Do not edit this wiki by hand — changes are overwritten on the next sync.**
-
 # Repositories
 
 Publish panels, actions, themes, layouts and more from a GitHub repository anyone can add to Clink.

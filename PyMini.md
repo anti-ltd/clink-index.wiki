@@ -1,5 +1,3 @@
-> **Synced from [clinkkeys.app/docs](https://clinkkeys.app/docs). Do not edit this wiki by hand — changes are overwritten on the next sync.**
-
 # PyMini
 
 The interpreter your panels, actions and plugins run on, and a Swift package you can put in your own app. Why it exists, what it promises, and what changed in each version.

@@ -1,5 +1,3 @@
-> **Synced from [clinkkeys.app/docs](https://clinkkeys.app/docs). Do not edit this wiki by hand — changes are overwritten on the next sync.**
-
 # Actions
 
 An action takes text in, runs a script, and puts text back. Here is the contract, the input sources, and the whole language.

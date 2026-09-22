@@ -1,5 +1,3 @@
-> **Synced from [clinkkeys.app/docs](https://clinkkeys.app/docs). Do not edit this wiki by hand — changes are overwritten on the next sync.**
-
 # Plugins
 
 Plugins are small scripts that add to the keyboard without replacing it. The first one shows your typing speed on the space bar. This page covers the functions a plugin can define, the calls it can make, and where its settings show up.

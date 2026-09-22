@@ -1,5 +1,3 @@
-> **Synced from [clinkkeys.app/docs](https://clinkkeys.app/docs). Do not edit this wiki by hand — changes are overwritten on the next sync.**
-
 # Creator
 
 Make a panel or an action here, in the browser. It runs while you build it, it writes the script Clink will run, and it hands you the file your phone opens.

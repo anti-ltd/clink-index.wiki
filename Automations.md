@@ -1,5 +1,3 @@
-> **Synced from [clinkkeys.app/docs](https://clinkkeys.app/docs). Do not edit this wiki by hand — changes are overwritten on the next sync.**
-
 # Automations
 
 Build temporary configuration rules, connect plugin events and commands, and use Clink’s existing widgets and links.

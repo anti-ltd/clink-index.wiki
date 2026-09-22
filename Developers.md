@@ -1,5 +1,3 @@
-> **Synced from [clinkkeys.app/docs](https://clinkkeys.app/docs). Do not edit this wiki by hand — changes are overwritten on the next sync.**
-
 # Developers
 
 Write a keyboard panel, a text action or a plugin in Python, publish a repository people can add, and drive Clink from widgets and links.
